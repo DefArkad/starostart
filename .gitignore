@@ -1,0 +1,72 @@
+# === СЕКРЕТЫ И НАСТРОЙКИ ОКРУЖЕНИЯ ===
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.pfx
+config.local.*
+
+# === СИСТЕМНЫЙ МУСОР ===
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]ownloads/
+$RECYCLE.BIN/
+*.lnk
+
+# === РЕДАКТОРЫ КОДА И IDE ===
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.code-workspace
+
+# JetBrains (PyCharm, WebStorm, Idea, etc.)
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Общие временные файлы редакторов
+*~
+*.swp
+*.bak
+
+# === ЛОГИ, КЭШ И ТЕСТЫ ===
+*.log
+logs/
+*.atlassian/
+.cache/
+.sass-cache/
+.eslintcache
+.npm/
+.yarn-clean
+.coverage
+htmlcov/
+.pytest_cache/
+
+# === СБОРКА И ЗАВИСИМОСТИ (ОБЩЕЕ) ===
+node_modules/
+venv/
+.venv/
+env/
+dist/
+build/
+out/
+target/
+bin/
+obj/
