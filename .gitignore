@@ -70,3 +70,9 @@ out/
 target/
 bin/
 obj/
+__pycache__/
+*.db
+node_modules/
+frontend/dist/
+server.log
+.pytest_cache/

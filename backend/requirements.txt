@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0
+openpyxl
+# 1.46 сломал совместимость с телеметрией FastAPI (get_logger), держим версию ниже
+opentelemetry-api<1.46
+# тесты
+httpx
+pytest
