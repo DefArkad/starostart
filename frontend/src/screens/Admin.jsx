@@ -77,7 +77,7 @@ export default function Admin() {
                       `${x.full_name}: теперь ${ROLE_NAMES[role].toLowerCase()}`)} />
                   </td>
                   <td>
-                    <GroupSelect groups={groups} value={x.group_id ?? ''} disabled={!needsGroup(x.role)} onChange={gid => run(
+                    <GroupSelect groups={groups} value={x.group_id ?? ''} onChange={gid => run(
                       () => api(`/admin/users/${x.id}`, { method: 'PATCH', body: gid ? { group_id: Number(gid) } : { clear_group: true } }),
                       `${x.full_name}: группа изменена`)} />
                   </td>
